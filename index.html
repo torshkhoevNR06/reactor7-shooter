@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Реактор 7 — 3D-арена</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d2530'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%2300c8dc' stroke-width='7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.1/build/three.module.js"}}</script>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="damage"></div>
+  <div id="crosshair" aria-hidden="true"><span></span><span></span></div>
+  <div id="flash" aria-hidden="true"></div>
+  <header id="hud" hidden>
+    <div class="hud-left"><b>РЕАКТОР <em>07</em></b><small>АРЕНА / ВЫЖИВАНИЕ</small></div>
+    <div class="hud-stats"><div>ЗДОРОВЬЕ <strong id="health">100</strong></div><div>ВОЛНА <strong id="wave">1</strong></div><div>ОЧКИ <strong id="score">0</strong></div><div>ПАТРОНЫ <strong id="ammo">30</strong><small id="reload"></small></div></div>
+    <div class="hud-right"><div id="shield">ЩИТ ГОТОВ · E</div><div id="fps">FPS —</div></div>
+  </header>
+  <div id="toast" aria-live="polite"></div>
+  <div id="overlay" class="visible">
+    <div class="panel">
+      <div class="eyebrow">ПРОТОКОЛ 07 / ТРЕНИРОВОЧНАЯ СТАНЦИЯ</div>
+      <h1 id="title">РЕАКТОР<span>7</span></h1>
+      <p id="message">Отрази волны роботов среди энергоблоков. Укрывайся за контейнерами и включай щит перед залпом.</p>
+      <div id="controls" class="controls"><div><b>W A S D</b><span>движение</span></div><div><b>МЫШЬ / ЛКМ</b><span>обзор / огонь</span></div><div><b>SHIFT / SPACE</b><span>бег / прыжок</span></div><div><b>R / E</b><span>перезарядка / щит</span></div><div><b>ESC</b><span>пауза</span></div></div>
+      <button id="action">НАЧАТЬ ИГРУ <span>→</span></button>
+      <div id="mobile-note" hidden>Для игры нужны клавиатура и мышь. Открой её на компьютере.</div>
+    </div>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
